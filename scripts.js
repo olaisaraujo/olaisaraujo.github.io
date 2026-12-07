@@ -193,6 +193,14 @@
   const scrubs = [...document.querySelectorAll('[data-scrub]')].map(el => ({ el, words: splitWords(el, 'scrub-word') }));
 
   const reel = document.querySelector('[data-reel]');
+  // celular: o círculo abre sozinho ao aparecer, em vez de acompanhar o scroll (que dava a sensação de travar)
+  const reelAuto = matchMedia('(max-width: 768px)');
+  if (reel && 'IntersectionObserver' in window) {
+    const ro = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting && reelAuto.matches) { reel.style.removeProperty('--p'); reel.classList.add('is-open'); ro.disconnect(); }
+    }, { threshold: 0.3 });
+    ro.observe(reel);
+  }
   const hs = document.querySelector('[data-hscroll]');
   const track = hs?.querySelector('[data-hscroll-track]');
   const hsCards = track ? [...track.children] : [];
@@ -229,7 +237,7 @@
     }
     if (reduce) return;
 
-    if (reel) {
+    if (reel && !reelAuto.matches) {
       const r = reel.getBoundingClientRect();
       reel.style.setProperty('--p', clamp01(-r.top / (r.height - vh)).toFixed(4));
     }

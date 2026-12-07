@@ -14,10 +14,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Unbounded:wght@900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/tokens.css?v=74">
-  <link rel="stylesheet" href="styles/main.css?v=74">
-  <link rel="stylesheet" href="styles/home.css?v=74">
-  <link rel="stylesheet" href="styles/motion.css?v=74">
+  <link rel="stylesheet" href="styles/tokens.css?v=75">
+  <link rel="stylesheet" href="styles/main.css?v=75">
+  <link rel="stylesheet" href="styles/home.css?v=75">
+  <link rel="stylesheet" href="styles/motion.css?v=75">
   <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add('js');/* captura da miniatura (navegador automatizado ou sem armazenamento): pula a abertura e mostra a home pronta */(function(){var c=navigator.webdriver===true||/[?&]thumb/.test(location.search);try{sessionStorage.setItem('_t','1');sessionStorage.removeItem('_t')}catch(e){c=true}if(c)document.documentElement.classList.add('is-capture')})()</script>
 </head>
 <body>
@@ -67,8 +67,8 @@
     <div class="container site-header__inner">
       <a href="#inicio" aria-label="olaís — início"><img class="logo" src="assets/logo.svg" alt="" width="121" height="46"></a>
       <nav class="site-nav" aria-label="Principal">
-        <a href="#sobre" data-i18n="nav.about">sobre</a>
         <a href="#projetos" data-i18n="nav.projects">projetos</a>
+        <a href="#sobre" data-i18n="nav.about">sobre</a>
         <a href="#feedbacks" data-i18n="nav.feedbacks">feedbacks</a>
         <a href="#contato" data-i18n="nav.contact">contato</a>
       </nav>
@@ -163,61 +163,7 @@
       </div>
     </section>
 
-    <!-- ============ 4. Sobre + mini currículo ============ -->
-    <!-- Conteúdo resumido de assets/curriculo-lais-araujo.pdf -->
-    <section class="section" id="sobre">
-      <div class="container about-cv about-cv--center">
-        <div class="about-cv__text reveal">
-          <p class="overline" data-i18n="about.overline">Sobre</p>
-          <h2 class="about-cv__title scrub-text" data-scrub data-i18n="about.title">Experiência em produtos que as pessoas usam todos os dias.</h2>
-          <div class="about-cv__actions">
-            <a class="btn btn--primary" href="assets/curriculo-lais-araujo.pdf" target="_blank" rel="noopener"><span data-i18n="about.cv">ver currículo completo</span> <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
-          </div>
-        </div>
-
-        <!-- Linha do tempo: a linha cresce com o scroll e cada experiência entra uma a uma -->
-        <ol class="cv cv--timeline cv--center" aria-label="Experiência profissional" data-timeline>
-          <li class="cv__item">
-            <p class="cv__company">Globo/ACT · GloboPop</p>
-            <h3 class="cv__role" data-i18n="cv.ux.role">UX Designer Sênior</h3>
-            <p class="cv__period" data-i18n="cv.globopop.per">01/2026 · atual</p>
-            <p class="cv__desc" data-i18n="cv.globopop.desc">Ajudei a lançar o GloboPop, o app de vídeos curtos da Globo, com o feed para quem ainda não fez login, as novelinhas organizadas como série e um plugin de Figma que automatiza o handoff.</p>
-          </li>
-          <li class="cv__item">
-            <p class="cv__company">Globo/ACT · ge</p>
-            <h3 class="cv__role" data-i18n="cv.ux.role">UX Designer Sênior</h3>
-            <p class="cv__period">08/2025 · 12/2025</p>
-            <p class="cv__desc" data-i18n="cv.ge.desc">Desenhei experiências com IA nas transmissões ao vivo, como o “Você Sabia?” e o resumo em tempo real, para reduzir o abandono e manter o torcedor no jogo.</p>
-          </li>
-          <li class="cv__item">
-            <p class="cv__company">BR Media · App MIS</p>
-            <h3 class="cv__role" data-i18n="cv.mis.role">Product Designer Sênior</h3>
-            <p class="cv__period" data-i18n="cv.mis.per">08/2024 · 12/2024<br>04/2026 · 09/2026</p>
-            <p class="cv__desc" data-i18n="cv.mis.desc">Desenhei Comunidades, que liga marcas e creators no app MIS e no painel SIC: em uso por Dove, Pantene e Cetaphil, com 13% de engajamento, mais que o dobro do segmento.</p>
-          </li>
-          <li class="cv__item">
-            <p class="cv__company">Omie · SaaS</p>
-            <h3 class="cv__role" data-i18n="cv.omie.role">UX Designer Analyst Sênior</h3>
-            <p class="cv__period">01/2025 · 08/2025</p>
-            <p class="cv__desc" data-i18n="cv.omie.desc">Em Growth, criei o design system que reduziu em 40% o prazo de entrega das landing pages e otimizei o cadastro, gerando cerca de +100 agendamentos no período analisado.</p>
-          </li>
-          <li class="cv__item">
-            <p class="cv__company" data-i18n="cv.zamp.co">Zamp · Burger King e Popeyes</p>
-            <h3 class="cv__role">UX/UI Designer</h3>
-            <p class="cv__period">02/2022 · 08/2024</p>
-            <p class="cv__desc" data-i18n="cv.zamp.desc">Liderei o design e a pesquisa do novo cardápio dos totens, com +28% em vendas, +9,1% no ticket médio e +15 p.p. no NPS transacional.</p>
-          </li>
-          <li class="cv__item">
-            <p class="cv__company">Trendx · Goper</p>
-            <h3 class="cv__role">Product Designer</h3>
-            <p class="cv__period">01/2019 · 01/2022</p>
-            <p class="cv__desc" data-i18n="cv.goper.desc">Fui a primeira designer da empresa e criei a área de design do zero: processos de UX/UI, pesquisa com usuários, identidade visual e design system.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============ 5. Projetos em destaque ============ -->
+    <!-- ============ 4. Projetos em destaque ============ -->
     <section class="section section--projects" id="projetos">
       <!-- No computador a seção fica parada e os projetos andam para o lado com o scroll; no celular, deslizam com o dedo -->
       <div class="hscroll" data-hscroll>
@@ -286,6 +232,60 @@
         <!-- linha que acompanha o scroll dos projetos -->
         <div class="container hscroll__progress" aria-hidden="true"><span class="hscroll__line"><span data-hscroll-bar></span></span></div>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. Sobre + mini currículo ============ -->
+    <!-- Conteúdo resumido de assets/curriculo-lais-araujo.pdf -->
+    <section class="section" id="sobre">
+      <div class="container about-cv about-cv--center">
+        <div class="about-cv__text reveal">
+          <p class="overline" data-i18n="about.overline">Sobre</p>
+          <h2 class="about-cv__title scrub-text" data-scrub data-i18n="about.title">Experiência em produtos que as pessoas usam todos os dias.</h2>
+          <div class="about-cv__actions">
+            <a class="btn btn--primary" href="assets/curriculo-lais-araujo.pdf" target="_blank" rel="noopener"><span data-i18n="about.cv">ver currículo completo</span> <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+          </div>
+        </div>
+
+        <!-- Linha do tempo: a linha cresce com o scroll e cada experiência entra uma a uma -->
+        <ol class="cv cv--timeline cv--center" aria-label="Experiência profissional" data-timeline>
+          <li class="cv__item">
+            <p class="cv__company">Globo/ACT · GloboPop</p>
+            <h3 class="cv__role" data-i18n="cv.ux.role">UX Designer Sênior</h3>
+            <p class="cv__period" data-i18n="cv.globopop.per">01/2026 · atual</p>
+            <p class="cv__desc" data-i18n="cv.globopop.desc">Ajudei a lançar o GloboPop, o app de vídeos curtos da Globo, com o feed para quem ainda não fez login, as novelinhas organizadas como série e um plugin de Figma que automatiza o handoff.</p>
+          </li>
+          <li class="cv__item">
+            <p class="cv__company">Globo/ACT · ge</p>
+            <h3 class="cv__role" data-i18n="cv.ux.role">UX Designer Sênior</h3>
+            <p class="cv__period">08/2025 · 12/2025</p>
+            <p class="cv__desc" data-i18n="cv.ge.desc">Desenhei experiências com IA nas transmissões ao vivo, como o “Você Sabia?” e o resumo em tempo real, para reduzir o abandono e manter o torcedor no jogo.</p>
+          </li>
+          <li class="cv__item">
+            <p class="cv__company">BR Media · App MIS</p>
+            <h3 class="cv__role" data-i18n="cv.mis.role">Product Designer Sênior</h3>
+            <p class="cv__period" data-i18n="cv.mis.per">08/2024 · 12/2024<br>04/2026 · 09/2026</p>
+            <p class="cv__desc" data-i18n="cv.mis.desc">Desenhei Comunidades, que liga marcas e creators no app MIS e no painel SIC: em uso por Dove, Pantene e Cetaphil, com 13% de engajamento, mais que o dobro do segmento.</p>
+          </li>
+          <li class="cv__item">
+            <p class="cv__company">Omie · SaaS</p>
+            <h3 class="cv__role" data-i18n="cv.omie.role">UX Designer Analyst Sênior</h3>
+            <p class="cv__period">01/2025 · 08/2025</p>
+            <p class="cv__desc" data-i18n="cv.omie.desc">Em Growth, criei o design system que reduziu em 40% o prazo de entrega das landing pages e otimizei o cadastro, gerando cerca de +100 agendamentos no período analisado.</p>
+          </li>
+          <li class="cv__item">
+            <p class="cv__company" data-i18n="cv.zamp.co">Zamp · Burger King e Popeyes</p>
+            <h3 class="cv__role">UX/UI Designer</h3>
+            <p class="cv__period">02/2022 · 08/2024</p>
+            <p class="cv__desc" data-i18n="cv.zamp.desc">Liderei o design e a pesquisa do novo cardápio dos totens, com +28% em vendas, +9,1% no ticket médio e +15 p.p. no NPS transacional.</p>
+          </li>
+          <li class="cv__item">
+            <p class="cv__company">Trendx · Goper</p>
+            <h3 class="cv__role">Product Designer</h3>
+            <p class="cv__period">01/2019 · 01/2022</p>
+            <p class="cv__desc" data-i18n="cv.goper.desc">Fui a primeira designer da empresa e criei a área de design do zero: processos de UX/UI, pesquisa com usuários, identidade visual e design system.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -450,10 +450,10 @@
     </div>
   </footer>
 
-  <script src="i18n.js?v=74" defer></script>
-  <script src="logo-intro.js?v=74" defer></script>
-  <script src="scripts.js?v=74" defer></script>
-  <script src="fluid.js?v=74" defer></script>
-  <script src="nebula.js?v=74" defer></script>
+  <script src="i18n.js?v=75" defer></script>
+  <script src="logo-intro.js?v=75" defer></script>
+  <script src="scripts.js?v=75" defer></script>
+  <script src="fluid.js?v=75" defer></script>
+  <script src="nebula.js?v=75" defer></script>
 </body>
 </html>
