@@ -56,7 +56,7 @@ def tela(lang, titulo, idx):
           <span class="cs-lock__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="10.5" width="16" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span>
           <p class="cs-kicker">{t("Case protegido · Globo", "Protected case · Globo")}</p>
           <h1 class="cs-title">{titulo}</h1>
-          <p class="cs-lead">{t("Este estudo de caso tem informações confidenciais da Globo. Digite a senha para ver o case completo.", "This case study contains confidential Globo information. Enter the password to see the full case.")}</p>
+          <p class="cs-lead">{t("Digite a senha para ver o case completo.", "Enter the password to see the full case.")}</p>
           <form class="cs-lock__form" novalidate>
             <div class="field">
               <label for="{fid}">{t("Senha", "Password")}</label>

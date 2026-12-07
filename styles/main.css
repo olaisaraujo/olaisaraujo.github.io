@@ -221,8 +221,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .project-card__arrow .icon { width: 20px; height: 20px; }
 /* case protegido por senha: selo discreto ao lado da seta */
 .project-card__top:has(.project-card__lock) .project-card__logo { margin-right: auto; }
-.project-card__lock { display: inline-flex; align-items: center; gap: 6px; height: 32px; margin-top: 6px; padding: 0 12px 0 10px; border-radius: var(--radius-full); background: rgb(0 0 0 / .06); color: var(--card-mute); font: 600 12px/1 var(--font-family); white-space: nowrap; }
-.project-card__lock .icon { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.project-card__lock { display: inline-grid; place-items: center; flex: none; width: 32px; height: 32px; margin-top: 6px; border-radius: var(--radius-full); background: rgb(0 0 0 / .06); color: var(--card-mute); font: 600 12px/1 var(--font-family); white-space: nowrap; }
+.project-card__lock .icon { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .project-card__title {
   font: 600 clamp(22px, 1.9vw, 28px)/1.2 var(--font-family); letter-spacing: -0.02em; color: var(--card-ink);
   overflow-wrap: break-word; transition: color .45s ease;

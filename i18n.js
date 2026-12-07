@@ -24,7 +24,6 @@
     'logos.label': 'companies and brands I’ve worked with',
     'cta.overline': "Contact",
     'cta.title': "So, shall we work together?",
-    'cta.text': "Less formality, more conversation. Let’s chat about your product or your open role.",
     'cta.btn': "open WhatsApp",
     'cta.phrase': "Design is about people.<br> <span class=\"highlight\">Every pixel</span> has a<br> <span class=\"brand\">purpose</span>.",
     'foot.cv': "Résumé",
