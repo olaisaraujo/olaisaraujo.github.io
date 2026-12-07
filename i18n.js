@@ -56,6 +56,7 @@
     'card.goper.tag1': 'Product 0→1',
     'card.goper.title': 'The gym that fits your routine',
     'card.goper.desc': 'First designer at the company: a fitness ecosystem built from scratch during the pandemic, for trainers and students.',
+    'card.lock': "password",
     'card.bk.tag0': "Self-service",
     'card.bk.tag1': "Research",
     'card.bk.tag2': "Card sorting",

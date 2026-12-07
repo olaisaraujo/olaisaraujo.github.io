@@ -23,3 +23,11 @@ Fale com a Laís em português do Brasil, de forma direta e sem jargão técnico
 - Cache: depois de mudar CSS ou JS, aumente o `?v=N` nos `<link>` e `<script>` de todas as páginas.
 - Textos novos da home precisam de `data-i18n` e tradução em `i18n.js`; nos cases, edite os blocos PT e EN.
 - Layout dos cases: `styles/case.css` (prefixo `cs-`). Mídias de cada case em `images/projetos/<case>/`.
+
+## Cases protegidos por senha (Globo: ge, Feed anônimo, Novelinhas)
+
+- No GitHub essas páginas ficam **trancadas**: o conteúdo do `<main>` é criptografado e o `lock.js` mostra a tela de senha.
+- Para editar: `python3 ferramentas/cadeado.py abrir projetos/<case>.html`, edite, teste e rode `fechar` antes de commitar. **Nunca** faça commit de um desses cases destrancado.
+- A senha nunca vai para arquivo nem para o chat do commit: peça à Laís ou use a variável `CADEADO_SENHA` só no terminal.
+- Mesma senha para os 3 cases. Se mudar o `lock.js`, aumente o `?v=` em `ferramentas/cadeado.py` (LOCK_JS) e tranque de novo.
+- MIS (`mis-comunidades.html`) e Goper (`goper.html`) estão **ocultos**: fora da home e com `noindex`, mas as páginas existem.

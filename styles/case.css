@@ -500,3 +500,28 @@ html:not(.has-cursor-ring) [data-cs-expand]:hover .cs-phone__cta, [data-cs-expan
   .cs-phone__cta-hover, .cs-phone__cta-touch { display: none !important; }
   .cs-phone__cta .icon { width: 14px; height: 14px; }
 }
+
+/* ==========================================================================
+   Tela de senha dos cases protegidos (lock.js + ferramentas/cadeado.py)
+   ========================================================================== */
+.cs-lock { display: grid; gap: var(--spacing-8); padding-block: var(--spacing-24) var(--spacing-30, 120px); }
+.cs-lock[hidden] { display: none; }
+.cs-lock [data-lang-block] { display: grid; gap: var(--spacing-8); }
+.cs-lock [data-lang-block][hidden] { display: none; }
+.cs-lock__card { display: grid; gap: var(--spacing-5); max-width: 680px; padding: var(--spacing-12); border-radius: 24px; background: var(--cs-panel); border: 1px solid var(--cs-panel-line); }
+.cs-lock__card .cs-title { font-size: clamp(26px, 3vw, 40px); }
+.cs-lock__card .cs-lead { font-size: 18px; }
+.cs-lock__icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 16px; background: var(--color-surface-brand); }
+.cs-lock__icon svg { width: 28px; height: 28px; fill: none; stroke: var(--color-text-on-brand, #fff); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.cs-lock__form { margin-top: var(--spacing-2); }
+.cs-lock__row { display: flex; gap: var(--spacing-3); }
+.cs-lock__row input { flex: 1; min-width: 0; }
+.cs-lock__row .btn { flex: none; }
+.cs-lock__help { font: var(--text-body-s); color: var(--color-text-secondary); }
+.cs-lock__help a { display: inline-flex; align-items: center; gap: 4px; color: var(--color-text-accent); font-weight: 600; }
+.cs-lock__help .icon { width: 16px; height: 16px; }
+@media (max-width: 640px) {
+  .cs-lock { padding-block: var(--spacing-12) var(--spacing-20); }
+  .cs-lock__card { padding: var(--spacing-6); border-radius: 20px; }
+  .cs-lock__row { flex-direction: column; }
+}
