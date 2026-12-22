@@ -386,6 +386,3 @@ img.gallery__photo { padding: 0; }
 
 /* celular: o botão "projetos" do topo sai, porque o menu fixo embaixo já leva para o mesmo lugar */
 @media (max-width: 768px) { .intro__projects { display: none; } }
-
-/* números dos feedbacks: a 3ª coluna (+28%, com legenda maior) ganha mais espaço */
-.testi__numbers { grid-template-columns: minmax(0, .8fr) minmax(0, .8fr) minmax(0, 1.4fr); }
