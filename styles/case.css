@@ -525,3 +525,6 @@ html:not(.has-cursor-ring) [data-cs-expand]:hover .cs-phone__cta, [data-cs-expan
   .cs-lock__card { padding: var(--spacing-6); border-radius: 20px; }
   .cs-lock__row { flex-direction: column; }
 }
+
+/* gráfico com título: encolhe em telas muito estreitas (ex.: iPhone SE, 320px) */
+.cs-chart { min-width: 0; max-width: 100%; grid-template-columns: minmax(0, 1fr); }

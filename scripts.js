@@ -306,7 +306,13 @@
       dots.forEach((d, i) => { d.classList.remove('is-active'); d.removeAttribute('aria-current'); });
       void dots[idx].offsetWidth; // reinicia a animação do tracinho
       dots[idx].classList.add('is-active'); dots[idx].setAttribute('aria-current', 'true');
+      setBadge();
     };
+    // selo da empresa acompanha o depoimento ativo (e o idioma)
+    const badge = sl.querySelector('[data-testi-badge]');
+    const setBadge = () => { if (!badge) return; const s = slides[idx]; badge.textContent = (document.documentElement.classList.contains('lang-en') && s.dataset.badgeEn) || s.dataset.badge || ''; };
+    new MutationObserver(setBadge).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+    setBadge();
     dots.forEach((d, i) => { d.addEventListener('click', () => go(i)); d.querySelector('span').addEventListener('animationend', () => go(idx + 1)); });
     sl.querySelector('.testi__prev')?.addEventListener('click', () => go(idx - 1));
     sl.querySelector('.testi__next')?.addEventListener('click', () => go(idx + 1));

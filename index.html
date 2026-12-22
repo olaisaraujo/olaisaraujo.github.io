@@ -23,10 +23,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Unbounded:wght@900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/tokens.css?v=80">
-  <link rel="stylesheet" href="styles/main.css?v=80">
-  <link rel="stylesheet" href="styles/home.css?v=80">
-  <link rel="stylesheet" href="styles/motion.css?v=80">
+  <link rel="stylesheet" href="styles/tokens.css?v=83">
+  <link rel="stylesheet" href="styles/main.css?v=83">
+  <link rel="stylesheet" href="styles/home.css?v=83">
+  <link rel="stylesheet" href="styles/motion.css?v=83">
   <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add('js');/* captura da miniatura (navegador automatizado ou sem armazenamento): pula a abertura e mostra a home pronta */(function(){var c=navigator.webdriver===true||/[?&]thumb/.test(location.search);try{sessionStorage.setItem('_t','1');sessionStorage.removeItem('_t')}catch(e){c=true}if(c)document.documentElement.classList.add('is-capture')})()</script>
 </head>
 <body>
@@ -359,24 +359,59 @@
           <div class="testi__content">
             <div class="testi__top">
               <span class="testi__mark" aria-hidden="true">“</span>
-              <span class="testi__badge" data-i18n="testi.badge">Zamp · Burger King e Popeyes</span>
+              <span class="testi__badge" data-testi-badge>Globo · GloboPop</span>
             </div>
             <div class="testi__slides" aria-live="polite">
-            <figure class="testi__slide is-active" id="depoimento-1" aria-roledescription="slide" aria-label="1 de 3">
+            <figure class="testi__slide is-active" id="depoimento-1" aria-roledescription="slide" aria-label="1 de 8" data-badge="Globo · GloboPop" data-badge-en="Globo · GloboPop">
+              <blockquote class="testi__quote">“A Laís é uma designer que passa por todas as etapas do trabalho com consistência e qualidade, propondo soluções e evoluções relevantes para o produto e com um grande potencial criativo. […] Recomendo a Laís sem hesitar a qualquer time que busque uma designer sênior completa, criativa e confiável.”</blockquote>
+              <figcaption class="testi__author">
+                <span class="testi__avatar testi__avatar--l" aria-hidden="true">VR</span>
+                <span><span class="testi__name">Victor Rosato</span><span class="testi__role" data-i18n="testi.role4">Product Design Lead · Globo</span></span>
+              </figcaption>
+            </figure>
+            <figure class="testi__slide" id="depoimento-2" aria-roledescription="slide" aria-label="2 de 8" data-badge="Globo · GloboPop" data-badge-en="Globo · GloboPop" aria-hidden="true">
+              <blockquote class="testi__quote">“Pude acompanhar de perto sua participação em todo o processo de evolução do GloboPop, tocando projetos desafiadores com bastante qualidade técnica. […] Dedicação, paciência e proatividade são os principais pontos fortes da Laís.”</blockquote>
+              <figcaption class="testi__author">
+                <span class="testi__avatar testi__avatar--l" aria-hidden="true">TF</span>
+                <span><span class="testi__name">Thamires Falcão</span><span class="testi__role" data-i18n="testi.role5">Senior Product Designer · Globo</span></span>
+              </figcaption>
+            </figure>
+            <figure class="testi__slide" id="depoimento-3" aria-roledescription="slide" aria-label="3 de 8" data-badge="Globo · GloboPop" data-badge-en="Globo · GloboPop" aria-hidden="true">
+              <blockquote class="testi__quote">“Desde o início, ela demonstrou imenso comprometimento e cuidado com todas as etapas da criação de novas soluções. […] A Laís é a profissional completa que todo time merece.”</blockquote>
+              <figcaption class="testi__author">
+                <span class="testi__avatar testi__avatar--l" aria-hidden="true">CO</span>
+                <span><span class="testi__name">Caique Oliveira</span><span class="testi__role" data-i18n="testi.role6">Product Designer · Globo</span></span>
+              </figcaption>
+            </figure>
+            <figure class="testi__slide" id="depoimento-4" aria-roledescription="slide" aria-label="4 de 8" data-badge="Omie" data-badge-en="Omie" aria-hidden="true">
+              <blockquote class="testi__quote">“Ela é dona de um talento técnico grandioso, sendo extremamente criativa, organizada, tem facilidade na resolução de problemas e muito comunicativa […]. É capaz de conduzir projetos inteiros com total autonomia e trocando com as áreas responsáveis.”</blockquote>
+              <figcaption class="testi__author">
+                <span class="testi__avatar testi__avatar--l" aria-hidden="true">RL</span>
+                <span><span class="testi__name">Renato Lima</span><span class="testi__role" data-i18n="testi.role7">Tech Lead e Project Manager · Omie</span></span>
+              </figcaption>
+            </figure>
+            <figure class="testi__slide" id="depoimento-5" aria-roledescription="slide" aria-label="5 de 8" data-badge="Omie" data-badge-en="Omie" aria-hidden="true">
+              <blockquote class="testi__quote">“Um ponto que gosto bastante no seu trabalho é a preocupação com o lado do desenvolvimento. Ela não pensa apenas no design, mas também em como aquilo vai funcionar na prática e chegar até o usuário.”</blockquote>
+              <figcaption class="testi__author">
+                <span class="testi__avatar testi__avatar--l" aria-hidden="true">NB</span>
+                <span><span class="testi__name">Nilson Batista</span><span class="testi__role" data-i18n="testi.role8">Desenvolvedor Web Fullstack Pleno · Omie</span></span>
+              </figcaption>
+            </figure>
+            <figure class="testi__slide" id="depoimento-6" aria-roledescription="slide" aria-label="6 de 8" data-badge="Zamp · Burger King e Popeyes" data-badge-en="Zamp · Burger King &amp; Popeyes" aria-hidden="true">
               <blockquote class="testi__quote">“Ela liderou e executou todo o redesign dos nossos totens de autoatendimento do Burger King. […] Como resultado, tivemos uma jornada de compra mais fluida e benéfica para o nosso negócio, uma vez que aumentamos em 6 p.p. a adesão de sugestões já na primeira semana de implementação das novas telas.”</blockquote>
               <figcaption class="testi__author">
                 <span class="testi__avatar testi__avatar--l" aria-hidden="true">FR</span>
                 <span><span class="testi__name">Flávia Rocha</span><span class="testi__role" data-i18n="testi.role1">Product Manager · Zamp (Burger King e Popeyes)</span></span>
               </figcaption>
             </figure>
-            <figure class="testi__slide" id="depoimento-2" aria-roledescription="slide" aria-label="2 de 3" aria-hidden="true">
+            <figure class="testi__slide" id="depoimento-7" aria-roledescription="slide" aria-label="7 de 8" data-badge="Zamp · Burger King e Popeyes" data-badge-en="Zamp · Burger King &amp; Popeyes" aria-hidden="true">
               <blockquote class="testi__quote">“Ela se destacou em responder de forma ágil aos achados de pesquisa, […] resultando em ótimos fluxos e interfaces intuitivas.”</blockquote>
               <figcaption class="testi__author">
                 <span class="testi__avatar testi__avatar--l" aria-hidden="true">AB</span>
                 <span><span class="testi__name">Adriano Barros</span><span class="testi__role" data-i18n="testi.role2">Coordenador de UX · Zamp</span></span>
               </figcaption>
             </figure>
-            <figure class="testi__slide" id="depoimento-3" aria-roledescription="slide" aria-label="3 de 3" aria-hidden="true">
+            <figure class="testi__slide" id="depoimento-8" aria-roledescription="slide" aria-label="8 de 8" data-badge="Zamp · Burger King e Popeyes" data-badge-en="Zamp · Burger King &amp; Popeyes" aria-hidden="true">
               <blockquote class="testi__quote">“Sua proatividade em padronização junto ao nosso Design System e habilidade em comunicar para o time e demais stakeholders […] são parte de um caminho de sucesso.”</blockquote>
               <figcaption class="testi__author">
                 <span class="testi__avatar testi__avatar--l" aria-hidden="true">MR</span>
@@ -385,7 +420,7 @@
             </figure>
             </div>
             <div class="testi__controls">
-              <div class="testi__dots"><button type="button" class="testi__dot is-active" aria-label="Depoimento 1" aria-controls="depoimento-1" aria-current="true"><span></span></button><button type="button" class="testi__dot" aria-label="Depoimento 2" aria-controls="depoimento-2"><span></span></button><button type="button" class="testi__dot" aria-label="Depoimento 3" aria-controls="depoimento-3"><span></span></button></div>
+              <div class="testi__dots"><button type="button" class="testi__dot is-active" aria-label="Depoimento 1" aria-controls="depoimento-1" aria-current="true"><span></span></button><button type="button" class="testi__dot" aria-label="Depoimento 2" aria-controls="depoimento-2"><span></span></button><button type="button" class="testi__dot" aria-label="Depoimento 3" aria-controls="depoimento-3"><span></span></button><button type="button" class="testi__dot" aria-label="Depoimento 4" aria-controls="depoimento-4"><span></span></button><button type="button" class="testi__dot" aria-label="Depoimento 5" aria-controls="depoimento-5"><span></span></button><button type="button" class="testi__dot" aria-label="Depoimento 6" aria-controls="depoimento-6"><span></span></button><button type="button" class="testi__dot" aria-label="Depoimento 7" aria-controls="depoimento-7"><span></span></button><button type="button" class="testi__dot" aria-label="Depoimento 8" aria-controls="depoimento-8"><span></span></button></div>
               <div class="testi__arrows">
                 <button type="button" class="icon-btn testi__prev" aria-label="Depoimento anterior"><svg class="icon" aria-hidden="true" style="rotate:180deg"><use href="#arrow-right"/></svg></button>
                 <button type="button" class="icon-btn testi__next" aria-label="Próximo depoimento"><svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
@@ -458,10 +493,10 @@
     </div>
   </footer>
 
-  <script src="i18n.js?v=80" defer></script>
-  <script src="logo-intro.js?v=80" defer></script>
-  <script src="scripts.js?v=80" defer></script>
-  <script src="fluid.js?v=80" defer></script>
-  <script src="nebula.js?v=80" defer></script>
+  <script src="i18n.js?v=83" defer></script>
+  <script src="logo-intro.js?v=83" defer></script>
+  <script src="scripts.js?v=83" defer></script>
+  <script src="fluid.js?v=83" defer></script>
+  <script src="nebula.js?v=83" defer></script>
 </body>
 </html>

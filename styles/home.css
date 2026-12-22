@@ -386,3 +386,10 @@ img.gallery__photo { padding: 0; }
 
 /* celular: o botão "projetos" do topo sai, porque o menu fixo embaixo já leva para o mesmo lugar */
 @media (max-width: 768px) { .intro__projects { display: none; } }
+/* depoimentos: com 8 tracinhos, eles encolhem para caber ao lado das setas em telas estreitas */
+.testi__dots { flex-wrap: wrap; min-width: 0; }
+@media (max-width: 640px) {
+  .testi__dot { width: 18px; }
+  .testi__dot.is-active { width: 36px; }
+  .testi__dots { gap: 6px; }
+}
