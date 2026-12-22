@@ -45,6 +45,7 @@
     'testi.role6': "Product Designer · Globo",
     'testi.role7': "Tech Lead and Project Manager · Omie",
     'testi.role8': "Full-stack Web Developer · Omie",
+    'testi.role9': "UX/UI Designer · RTEC",
     'process.1.title': "Understand the problem",
     'process.1.text': "I start by aligning with product, engineering and business on what needs to change and how we’ll know it worked. Before opening Figma, I review data, past research and technical constraints.",
     'process.2.title': "Research and explore",
